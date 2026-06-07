@@ -1,0 +1,30 @@
+{
+  "name": "gambit-coffee",
+  "version": "0.1.0",
+  "description": "Zero-dependency client for the Gambit Coffee Shop API — free, open chess puzzles, openings, board images, game replays and an AI coach.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["chess", "puzzles", "gambit", "coffee-shop", "openings", "fen", "ai", "coach", "api"],
+  "license": "MIT",
+  "homepage": "https://gambit-chess-app.vercel.app/coffee/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/kidorange125/gambit-coffee.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
