@@ -22,7 +22,7 @@
   "homepage": "https://gambit-chess-app.vercel.app/coffee/docs",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/kidorange125/gambit-coffee.git"
+    "url": "git+https://github.com/kidorange125-star/gambit-coffee.git"
   },
   "devDependencies": {
     "typescript": "^5.5.0"
